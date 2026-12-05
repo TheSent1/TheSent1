@@ -15,12 +15,13 @@ I'm streamlining multifamily ops: Energy modeling (eQUEST, IECC/EBEWE), radon te
 - Benchmarked 200+ units → $500K+ savings potential
 - NRPP-certified; HUD radon testing for multifamily
 - 50+ resident events → 15% satisfaction lift
-## Featured Repos (Gauntlet-Ready AI Projects)
-- **[noivaulter](https://github.com/TheSent1/noivaulter)**: ML vault unlocking energy ROI in multifamily.
-- **[radonshadow](https://github.com/TheSent1/radonshadow)**: Invisible radon guardian dashboard.
-- **[vibeweaver](https://github.com/TheSent1/vibeweaver)**: NLP spinner for resident event vibes.
-- **[ringforge](https://github.com/TheSent1/ringforge)**: Gesture forge for AR ring prototypes.
-- **[coinoracle](https://github.com/TheSent1/coinoracle)**: Budget prophecy optimizer.
+## Early Experiments & Sketches
+Small prototype scripts and concept sketches:
+- **[noivaulter](https://github.com/TheSent1/noivaulter)**: ML vault sketch for energy ROI in multifamily.
+- **[radonshadow](https://github.com/TheSent1/radonshadow)**: Early sketch for a radon guardian dashboard.
+- **[vibeweaver](https://github.com/TheSent1/vibeweaver)**: NLP sketch for resident event vibes.
+- **[ringforge](https://github.com/TheSent1/ringforge)**: Gesture sketch for AR ring prototypes.
+- **[coinoracle](https://github.com/TheSent1/coinoracle)**: Budget prophecy optimizer sketch.
 ## Let's Connect
 - 📧 [jgraves27@gmail.com](mailto:jgraves27@gmail.com)
 - 🔗 [LinkedIn: Jordan Graves](https://www.linkedin.com/in/jordan-graves-a473b3196)
